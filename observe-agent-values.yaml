@@ -1,0 +1,18 @@
+application:
+  prometheusScrape:
+    enabled: false
+cluster:
+  name: observe-agent-monitored-cluster
+node:
+  containers:
+    logs:
+      enabled: true
+  forwarder:
+    enabled: true
+    metrics:
+      outputFormat: otel
+observe:
+  collectionEndpoint:
+    value: https://161853246898.collect.observeinc.com/
+  token:
+    value: ds1aGAhapZ9LSLzA8OWm:O6PqJqoTCW4mKg5h4UZVMEYQMRubGwwy
